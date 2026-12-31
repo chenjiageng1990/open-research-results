@@ -1,2 +1,16 @@
-# open-research-results
-可复现的公开科研成果：研究报告、实验代码、结果图表与验证记录。Reproducible research outputs and validation records.
+# 公开科研成果 | Open Research Results
+
+本仓库用于归档可公开、可复现的研究成果，包括计算实验、模型验证及负结果。
+
+## 成果目录 | Research index
+
+目前尚未上传实验成果。后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
+
+## 发布原则 | Publication principles
+
+- 区分假设、模拟、公开数据离线验证与实测证据；不把模拟结果当作临床效果。
+- 报告有效样本数、对照基线、误差、失败案例和否决条件，不隐去负结果。
+- 仅公开有权发布的代码、报告和数据；第三方数据优先引用原始来源及许可，不上传个人敏感信息。
+- 研究结论可能随证据更新而修正；保留版本和更正记录。
+
+This repository archives reproducible computational research, validation results, and limitations. Public visibility does not override third-party licenses or data-use restrictions. Results are for research, not clinical use.
