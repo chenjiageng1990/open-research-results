@@ -8,6 +8,8 @@
 
 - [自然灾害预警研究第二阶段 A：参考标签冲突与归因审计](disaster-warning/phase-2-label-audit/README.md)（2026-12-31，限制原预警时间解释，保留修正记录）。
 
+- [自然灾害预警研究第二阶段 B：连续波形与快速识别边界](disaster-warning/phase-2b-continuous/README.md)（2026-12-31，1463小时实测信号回放；频谱模型最终识别改善但延迟更长）。
+
 后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
 
 ## 发布原则 | Publication principles

@@ -1,0 +1,4 @@
+method,threshold,high_planned,high_scoreable,high_fresh,high_ongoing,candidate_background_episodes,background_hours,candidate_per_hour,total_declarations,median_delay_s,hard_planned,hard_scoreable,hard_declarations,observed_hours
+ratio,2.4849066497880004,11,10,5,0,82,525.85,0.15593800513454406,92,150.0,1,1,1,552.0
+logistic,0.9995184349375928,11,10,8,0,33,525.85,0.06275553865170676,74,990.0,1,1,0,552.0
+isolation,never,11,10,0,0,0,525.85,0.0,0,,1,1,0,552.0
