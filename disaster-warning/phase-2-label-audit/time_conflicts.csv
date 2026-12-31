@@ -1,0 +1,4 @@
+event_id,zhou2025_case,archive_reference_utc,zhou_table2_cd29_utc,archive_minus_paper_seconds,match_status
+12,E1,2020-06-04T16:18:00.000Z,2020-06-04T15:38:51Z,2349,same_date_candidate_not_verified
+15,E8,2020-06-29T06:36:00.000Z,2020-06-29T05:49:13Z,2807,same_date_candidate_not_verified
+17,E11,2020-08-30T07:03:00.000Z,2020-08-30T05:52:23Z,4237,same_date_candidate_not_verified
