@@ -6,6 +6,8 @@
 
 - [自然灾害预警研究第一阶段：瑞士 Illgraben 泥石流历史波形回放](disaster-warning/phase-1-illgraben/README.md)（2026-12-31，阶段性负结果与数据覆盖审计）。
 
+- [自然灾害预警研究第二阶段 A：参考标签冲突与归因审计](disaster-warning/phase-2-label-audit/README.md)（2026-12-31，限制原预警时间解释，保留修正记录）。
+
 后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
 
 ## 发布原则 | Publication principles
