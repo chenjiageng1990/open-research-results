@@ -10,6 +10,8 @@
 
 - [自然灾害预警研究第二阶段 B：连续波形与快速识别边界](disaster-warning/phase-2b-continuous/README.md)（2026-12-31，1463小时实测信号回放；频谱模型最终识别改善但延迟更长）。
 
+- [自然灾害预警研究第三阶段 A：Gadria 跨流域迁移与传播时间核验](disaster-warning/phase-3a-gadria/README.md)（2027-01-01，独立局部水深时间差与跨站模型失效诊断）。
+
 后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
 
 ## 发布原则 | Publication principles

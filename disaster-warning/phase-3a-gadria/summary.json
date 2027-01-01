@@ -1,0 +1,106 @@
+{
+  "waveform_samples_per_channel": 1080000,
+  "clock_samples": 8640000,
+  "waveform_record_hours": 3.0,
+  "clock_record_hours": 24.0,
+  "absolute_clock_valid": false,
+  "phase2_training_positive": 1068,
+  "phase2_training_negative_or_unknown": 61328,
+  "original_thresholds": {
+    "ratio": 2.4849066497880004,
+    "logistic": 0.9995184349375928
+  },
+  "usable_relative_minutes": 150.5,
+  "relative_replay": {
+    "HHZ_ratio": {
+      "fresh_declarations_relative_min": [
+        68.5
+      ],
+      "sustained_minutes": 8.0
+    },
+    "HHZ_logistic": {
+      "fresh_declarations_relative_min": [
+        34.5,
+        37.5,
+        39.5,
+        44.5,
+        53.0,
+        57.0,
+        59.0,
+        79.0,
+        85.5,
+        144.5,
+        154.0,
+        163.0,
+        165.5
+      ],
+      "sustained_minutes": 111.0
+    },
+    "M1_ratio": {
+      "fresh_declarations_relative_min": [],
+      "sustained_minutes": 0.0
+    },
+    "M2_ratio": {
+      "fresh_declarations_relative_min": [],
+      "sustained_minutes": 0.0
+    },
+    "M3_ratio": {
+      "fresh_declarations_relative_min": [],
+      "sustained_minutes": 0.0
+    },
+    "M4_ratio": {
+      "fresh_declarations_relative_min": [
+        32.5
+      ],
+      "sustained_minutes": 0.5
+    },
+    "seismic_AND_any_acoustic": {
+      "fresh_declarations_relative_min": [],
+      "sustained_minutes": 0.0
+    },
+    "seismic_AND_two_acoustic": {
+      "fresh_declarations_relative_min": [],
+      "sustained_minutes": 0.0
+    },
+    "seismic_OR_any_acoustic": {
+      "fresh_declarations_relative_min": [
+        32.5,
+        68.5
+      ],
+      "sustained_minutes": 8.5
+    }
+  },
+  "hydraulic": {
+    "independent_depth_gauge_samples_each": 4200,
+    "duplicate_timestamp_samples_removed": 1,
+    "nominal_lead_s": [
+      30.0,
+      45.0,
+      120.0
+    ],
+    "sensitivity_valid_pairs": 26,
+    "sensitivity_total_pairs": 27,
+    "positive_lead_pairs": 25,
+    "sensitivity_lead_range_s": [
+      -18.0,
+      168.0
+    ],
+    "net_positive_count_after_extra_delay_s": {
+      "0": 3,
+      "15": 3,
+      "30": 2,
+      "60": 1,
+      "120": 0,
+      "600": 0
+    },
+    "previous_surge_prediction_abs_error_s": [
+      15.0,
+      75.0
+    ]
+  },
+  "source_sha256": {
+    "seismic_infrasound_GDR.mat": "14f30aebf2faa5c2f4b62789a99196d995232b164ad22c7d8294a0d02cbfb57e",
+    "Force_plate_data.mat": "82a74e5863127e1b48ace11287f78b18908ed56949d4a41ea42f528b077af5e3",
+    "Flow_depth.mat": "e9ac321350c83c78f011550df1827a2578d695b0db3cc289ce249fbf8b53c15a"
+  }
+}
