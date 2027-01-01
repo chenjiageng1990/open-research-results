@@ -12,6 +12,8 @@
 
 - [自然灾害预警研究第三阶段 A：Gadria 跨流域迁移与传播时间核验](disaster-warning/phase-3a-gadria/README.md)（2027-01-01，独立局部水深时间差与跨站模型失效诊断）。
 
+- [面向地外行星基地初期的人类生殖医学保障：PGT-A可移植胚胎随行储运与抵达后移植的技术路径及风险控制](papers/off-earth-reproductive-medicine/PDF_Proof.pdf)（2027-01-01 归档，作者提供的投稿审稿稿，原始 PDF；非期刊正式出版版本）。
+
 后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
 
 ## 发布原则 | Publication principles
