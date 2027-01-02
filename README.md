@@ -14,6 +14,10 @@
 
 - [面向地外行星基地初期的人类生殖医学保障：PGT-A可移植胚胎随行储运与抵达后移植的技术路径及风险控制](papers/off-earth-reproductive-medicine/PDF_Proof.pdf)（2027-01-01 归档，作者提供的投稿审稿稿，原始 PDF；非期刊正式出版版本）。
 
+- [自然灾害预警第三阶段 B：Moscardo 双站水深与涌浪关联审计](disaster-warning/phase-3b-moscardo/README.md)（2027-01-02，实测传播代理，自动预测校准未通过）。
+
+- [自然灾害预警研究结题报告与技术路线图](disaster-warning/FINAL_REPORT.md)（2027-01-02，明确负结果与后续独立验证门槛）。
+
 后续按项目归档，每项附研究问题、方法、参考数据来源、复现步骤、结果图表、局限及版本记录。
 
 ## 发布原则 | Publication principles

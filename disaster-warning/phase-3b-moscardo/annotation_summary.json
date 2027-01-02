@@ -1,0 +1,38 @@
+{
+  "development_planned": 5,
+  "development_match": 3,
+  "development_annotation_lags": [
+    23.0,
+    54.0,
+    14.0
+  ],
+  "fixed_lag_s": 23.0,
+  "test_planned": 9,
+  "test_matched": 5,
+  "test_annotation_lags": [
+    29.0,
+    147.0,
+    16.0,
+    19.0,
+    35.0
+  ],
+  "test_mae_s": 30.6,
+  "test_median_abs_error_s": 7.0,
+  "test_late_predictions": 2,
+  "test_early_predictions": 3,
+  "test_positive_delay_budget": {
+    "0": 5,
+    "15": 5,
+    "30": 2,
+    "60": 1,
+    "120": 1,
+    "600": 0
+  },
+  "test_comparable_threshold_lag_abs_difference_s": [
+    15.0,
+    579.0,
+    3.0,
+    0.0,
+    159.0
+  ]
+}

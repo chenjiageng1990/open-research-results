@@ -1,0 +1,15 @@
+day,split,surge,up_label_s,down_label_s,matched,annotation_lag_s,threshold_lag_s,threshold_up_s,threshold_down_s,oracle_fixed_forecast_lag_s,oracle_fixed_error_s
+2002-08-04,development,1,874.0,897.0,True,23.0,,,,23.0,0.0
+2003-06-14,development,,,,False,,,,,,
+2004-07-23,development,1,116.0,170.0,True,54.0,,,258.0,23.0,-31.0
+2006-08-24,development,,,,False,,,,,,
+2011-09-14,development,1,22.0,36.0,True,14.0,,,64.0,23.0,9.0
+2012-09-24,test,,,,False,,,,544.0,,
+2012-09-27,test,,,,False,,,,3280.0,,
+2016-06-16,test,1,47.0,76.0,True,29.0,14.0,70.0,84.0,23.0,-6.0
+2016-07-11,test,1,94.0,241.0,True,147.0,726.0,105.0,831.0,23.0,-124.0
+2016-07-13,test,1,193.0,,False,,332.0,213.0,545.0,,
+2016-07-22,test,1,74.0,90.0,True,16.0,13.0,82.0,95.0,23.0,7.0
+2017-08-10,test,1,250.0,269.0,True,19.0,19.0,255.0,274.0,23.0,4.0
+2018-06-12,test,1,420.0,,False,,577.0,461.0,1038.0,,
+2019-06-04,test,1,371.0,406.0,True,35.0,194.0,478.0,672.0,23.0,-12.0

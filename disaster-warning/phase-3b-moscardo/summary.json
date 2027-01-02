@@ -1,0 +1,121 @@
+{
+  "source_sha256": "e86d1d4d938d40d28f0a3599a21fa065dc2d76fd941c46c1addf3bac658b8c81",
+  "source_bytes": 1263144,
+  "rows": 41619,
+  "archived_dates": 26,
+  "results": [
+    {
+      "threshold_cm": 50,
+      "development_planned": 5,
+      "development_pairs": 0,
+      "development_positive_lags": 0,
+      "fixed_lag_s": null,
+      "k": null,
+      "test_planned": 9,
+      "test_pairs": 7,
+      "test_common": 0,
+      "test_nonpositive_lags": 0,
+      "positive_budget_counts": {
+        "0": 7,
+        "15": 5,
+        "30": 4,
+        "60": 4,
+        "120": 4,
+        "600": 1
+      },
+      "scores": {
+        "fixed": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        },
+        "scaled": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        }
+      },
+      "blackout_nominal_up_triggers": 7,
+      "blackout_new_up_triggers": 4,
+      "blackout_positive_budget_count": 4,
+      "upstream_absent_predictions": 0
+    },
+    {
+      "threshold_cm": 20,
+      "development_planned": 5,
+      "development_pairs": 0,
+      "development_positive_lags": 0,
+      "fixed_lag_s": null,
+      "k": null,
+      "test_planned": 9,
+      "test_pairs": 7,
+      "test_common": 0,
+      "test_nonpositive_lags": 0,
+      "positive_budget_counts": {
+        "0": 7,
+        "15": 7,
+        "30": 4,
+        "60": 3,
+        "120": 2,
+        "600": 0
+      },
+      "scores": {
+        "fixed": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        },
+        "scaled": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        }
+      },
+      "blackout_nominal_up_triggers": 7,
+      "blackout_new_up_triggers": 5,
+      "blackout_positive_budget_count": 4,
+      "upstream_absent_predictions": 0
+    },
+    {
+      "threshold_cm": 80,
+      "development_planned": 5,
+      "development_pairs": 0,
+      "development_positive_lags": 0,
+      "fixed_lag_s": null,
+      "k": null,
+      "test_planned": 9,
+      "test_pairs": 3,
+      "test_common": 0,
+      "test_nonpositive_lags": 0,
+      "positive_budget_counts": {
+        "0": 3,
+        "15": 1,
+        "30": 0,
+        "60": 0,
+        "120": 0,
+        "600": 0
+      },
+      "scores": {
+        "fixed": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        },
+        "scaled": {
+          "mae_s": null,
+          "mean_signed_error_s": null,
+          "late_count": 0
+        }
+      },
+      "blackout_nominal_up_triggers": 4,
+      "blackout_new_up_triggers": 2,
+      "blackout_positive_budget_count": 1,
+      "upstream_absent_predictions": 0
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  }
+}
